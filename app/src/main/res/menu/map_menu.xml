@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_clear_all"
+        android:title="Clear All"
+        android:icon="@drawable/ic_clear"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_zoom_to_points"
+        android:title="Zoom to Points"
+        app:showAsAction="never"/>
+
+</menu>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Solid background color -->
+    <item android:drawable="@color/primary_blue"/>
+
+    <!-- App icon in center (optional - remove if causes issues) -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/ic_launcher"
+            android:alpha="0.15"/>
+    </item>
+
+</layer-list>

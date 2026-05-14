@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Google Maps Distance</string>
+
+    <!-- UI Labels -->
+    <string name="distance_header">DISTANCE</string>
+    <string name="button_show">Show</string>
+    <string name="button_undo">Undo</string>
+    <string name="button_clear">Clear</string>
+
+    <!-- Point Selection -->
+    <string name="select_point_a">Select Point A</string>
+    <string name="select_point_b">Select Point B</string>
+    <string name="distance_label">Distance</string>
+    <string name="clear">Clear</string>
+    <string name="show_distance">Show Distance</string>
+    <string name="undo">Undo</string>
+    <string name="my_location">My Location</string>
+    <string name="point_a_title">Point A</string>
+    <string name="point_b_title">Point B</string>
+
+    <!-- Content Descriptions for Accessibility -->
+    <string name="ic_distance_description">Distance icon</string>
+    <string name="fab_my_location_description">Center map on my location</string>
+
+    <!-- GPS & Location Messages -->
+    <string name="gps_disabled">GPS Disabled</string>
+    <string name="enable_gps">Please enable GPS for accurate location</string>
+    <string name="settings">Settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="permission_required">Location Permission Required</string>
+    <string name="permission_message">Location permission is needed to show your current position on the map</string>
+
+    <!-- Distance Related Messages -->
+    <string name="distance_calculated">Distance calculated</string>
+    <string name="map_cleared">Map cleared. Select Point A to begin</string>
+    <string name="same_point_error">Point B must be different from Point A</string>
+    <string name="point_a_selected">Point A selected. Tap for Point B</string>
+    <string name="point_b_selected">Point B selected. Distance calculated</string>
+    <string name="undo_last_point">Undo last point</string>
+    <string name="last_point_undone">Last point removed</string>
+    <string name="fetching_location">Fetching your location...</string>
+
+    <!-- NEW - Previously missing hardcoded strings -->
+    <string name="distance_default">0.00 km</string>
+    <string name="point_a_removed">Point A removed</string>
+    <string name="nothing_to_undo">Nothing to undo</string>
+    <string name="using_last_location">Using last known location</string>
+    <string name="error_getting_location">Error getting location</string>
+    <string name="location_found">Location found! Tap map to select points</string>
+    <string name="location_permission_denied">Location permission denied. Cannot show your location.</string>
+    <string name="no_points_selected">No points selected</string>
+    <string name="share_distance_title">Share Distance</string>
+    <string name="distance_info_title">Distance Information</string>
+    <string name="ok">OK</string>
+    <string name="share">Share</string>
+    <string name="distance_share_text">Distance between points: </string>
+    <string name="select_both_points_first">Please select both points first</string>
+    <string name="could_not_get_location">Could not get location. Please enable GPS.</string>
+</resources>

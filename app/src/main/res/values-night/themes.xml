@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme for NIGHT mode -->
+    <style name="Base.Theme.GoogleMaps" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_light_blue</item>
+        <item name="colorPrimaryDark">@color/primary_dark_blue</item>
+        <item name="colorAccent">@color/primary_light_blue</item>
+        <item name="android:statusBarColor">@color/dark_grey</item>
+        <item name="android:windowBackground">@color/dark_grey</item>
+    </style>
+
+    <style name="Theme.GoogleMaps" parent="Base.Theme.GoogleMaps" />
+</resources>
